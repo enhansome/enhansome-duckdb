@@ -48,7 +48,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 * [DuckDB AWS Lambda layer (Node.js)](https://github.com/tobilg/duckdb-nodejs-layer) ⭐ 154 | 🐛 0 | 🌐 Python | 📅 2026-01-31 - Run DuckDB in AWS Lambda functions.
 * [Serverless Parquet Repartitioner](https://github.com/tobilg/serverless-parquet-repartitioner) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2025-03-30 - Use DuckDB to repartition data in S3-based Data Lakes.
 * [duckdb-docker](https://github.com/duckdb/duckdb-docker) ⭐ 25 | 🐛 3 | 🌐 Shell | 📅 2026-10-19 - Official Docker image for the DuckDB CLI.
-* [DuckDB AWS Lambda layer (Python)](https://github.com/bengeois/aws-layer-duckdb-python) ⭐ 15 | 🐛 4 | 🌐 Python | 📅 2026-10-28 - Run DuckDB in AWS Lambda functions using Python.
+* [DuckDB AWS Lambda layer (Python)](https://github.com/bengeois/aws-layer-duckdb-python) ⭐ 15 | 🐛 4 | 🌐 Python | 📅 2026-11-23 - Run DuckDB in AWS Lambda functions using Python.
 * [duckdb-nf](https://github.com/edmundmiller/duckdb-nf) ⭐ 3 | 🐛 0 | 🌐 Nextflow | 📅 2025-03-27 - Example uses of DuckDB with Nextflow.
 * [Official documentation](https://duckdb.org/docs/) - Official DuckDB documentation.
   * [Official blog](https://duckdb.org/news/) - Official DuckDB blog.
@@ -87,14 +87,14 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ## Client APIs
 
-* [Rust](https://github.com/duckdb/duckdb-rs) ⭐ 993 | 🐛 22 | 🌐 Rust | 📅 2026-11-22
-* [.NET](https://github.com/Giorgi/DuckDB.NET/) ⭐ 729 | 🐛 16 | 🌐 C# | 📅 2026-11-22
-* [Go](https://github.com/duckdb/duckdb-go) ⭐ 319 | 🐛 21 | 🌐 Go | 📅 2026-11-21
-* [Ruby](https://github.com/suketa/ruby-duckdb) ⭐ 265 | 🐛 11 | 🌐 Ruby | 📅 2026-11-22
+* [Rust](https://github.com/duckdb/duckdb-rs) ⭐ 994 | 🐛 25 | 🌐 Rust | 📅 2026-11-24
+* [.NET](https://github.com/Giorgi/DuckDB.NET/) ⭐ 729 | 🐛 16 | 🌐 C# | 📅 2026-11-23
+* [Go](https://github.com/duckdb/duckdb-go) ⭐ 319 | 🐛 18 | 🌐 Go | 📅 2026-11-23
+* [Ruby](https://github.com/suketa/ruby-duckdb) ⭐ 265 | 🐛 11 | 🌐 Ruby | 📅 2026-11-23
 * [PHP](https://github.com/satur-io/duckdb-php) ⭐ 92 | 🐛 13 | 🌐 C | 📅 2026-08-15
 * [Dart](https://github.com/TigerEyeLabs/duckdb-dart) ⭐ 72 | 🐛 13 | 🌐 Dart | 📅 2025-11-24
 * [PowerShell](https://github.com/dfinke/PSDuckDB) ⭐ 65 | 🐛 2 | 🌐 PowerShell | 📅 2024-09-10
-* [Common Lisp](https://github.com/ak-coram/cl-duckdb) ⭐ 58 | 🐛 5 | 🌐 Common Lisp | 📅 2026-11-09
+* [Common Lisp](https://github.com/ak-coram/cl-duckdb) ⭐ 59 | 🐛 5 | 🌐 Common Lisp | 📅 2026-11-09
 * [Haskell](https://github.com/Tritlo/duckdb-haskell) ⭐ 25 | 🐛 10 | 🌐 Haskell | 📅 2026-11-20
 * [PHP (PDO)](https://github.com/thomas-0816/pdo-duckdb-php) ⭐ 16 | 🐛 0 | 🌐 PHP | 📅 2026-11-22
 * [PHP (native extension)](https://github.com/martin-juul/php-duckdb) ⭐ 1 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Native PHP extension for DuckDB with a typed API, streaming results, and asynchronous queries.
@@ -122,13 +122,13 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [Rill Data](https://github.com/rilldata/rill) ⭐ 3,010 | 🐛 171 | 🌐 Go | 📅 2026-11-21 - Tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL. ([Rill Cloud](https://www.rilldata.com/pricing))
+* [Rill Data](https://github.com/rilldata/rill) ⭐ 3,011 | 🐛 178 | 🌐 TypeScript | 📅 2026-11-24 - Tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL. ([Rill Cloud](https://www.rilldata.com/pricing))
 * [Shaper](https://github.com/taleshape-com/shaper) ⭐ 1,282 | 🐛 29 | 🌐 Go | 📅 2026-11-20 - Open-source SQL-driven data dashboards, powering Taleshape, built on DuckDB. ([managed hosting](https://taleshape.com/plans-and-pricing))
 * [Evidence](https://evidence.dev) - Generate reports using SQL and markdown. The DuckDB connector allows querying across DuckDB, CSV, Parquet and JSON. ([Evidence Cloud](https://evidence.studio/pricing))
 
 #### Free & Open Source
 
-* [CloudBridge](https://github.com/JetSquirrel/cloudbridge) ⭐ 62 | 🐛 1 | 🌐 Rust | 📅 2026-11-18 - Open-source desktop app for analyzing cloud and AI costs, with a local DuckDB ledger, spending dashboards, and configurable alerts.
+* [CloudBridge](https://github.com/JetSquirrel/cloudbridge) ⭐ 62 | 🐛 1 | 🌐 Rust | 📅 2026-11-23 - Open-source desktop app for analyzing cloud and AI costs, with a local DuckDB ledger, spending dashboards, and configurable alerts.
 * [Pondview](https://github.com/paulmupeters/pondview-bi) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-18 - Open-source, DuckDB-powered BI workspace for AI-assisted analysis, SQL, charts, and dashboards.
 * [DUX](https://github.com/wikar/dux) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2026-10-16 - Self-hosted analytics stack with a semantic model, DAX-inspired queries compiled to DuckDB SQL, DuckLake storage and dashboards.
 
@@ -146,14 +146,14 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [LightlyStudio](https://github.com/lightly-ai/lightly-studio) ⭐ 913 | 🐛 114 | 🌐 Python | 📅 2026-11-22 - Computer vision dataset explorer that uses a local DuckDB file as its default database. ([LightlyStudio Enterprise](https://docs.lightly.ai/studio/enterprise/))
-* [Kavla](https://github.com/aleda145/kavla) ⭐ 45 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-22 - Infinite canvas for exploratory data analysis. Real time collaboration in the cloud version [kavla.dev](https://kavla.dev)
+* [LightlyStudio](https://github.com/lightly-ai/lightly-studio) ⭐ 913 | 🐛 93 | 🌐 Python | 📅 2026-11-23 - Computer vision dataset explorer that uses a local DuckDB file as its default database. ([LightlyStudio Enterprise](https://docs.lightly.ai/studio/enterprise/))
+* [Kavla](https://github.com/aleda145/kavla) ⭐ 46 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-23 - Infinite canvas for exploratory data analysis. Real time collaboration in the cloud version [kavla.dev](https://kavla.dev)
 * [Enso Analytics](https://www.ensoanalytics.com/) - Dual visual/textual programming language and analytics platform, allowing DuckDB to be used as a data engine for its visual analytics and low-code workflows. ([Enso Cloud](https://www.ensoanalytics.com/pricing))
 * [Latitude](https://latitude.so) - Latitude uses DuckDB to power data snapshots. Drop a CSV file and query it with SQL at the speed of light. ([paid cloud](https://latitude.so/pricing))
 
 #### Free & Open Source
 
-* [Dex](https://github.com/exmergo/dex) ⭐ 142 | 🐛 249 | 🌐 Python | 📅 2026-11-23 - Agent skills for profiling DuckDB databases, verifying joins, and mapping schemas through a read-only engine, with a seeded local DuckDB demo.
+* [Dex](https://github.com/exmergo/dex) ⭐ 143 | 🐛 242 | 🌐 Python | 📅 2026-11-24 - Agent skills for profiling DuckDB databases, verifying joins, and mapping schemas through a read-only engine, with a seeded local DuckDB demo.
 * [Apple Embedding Atlas](https://apple.github.io/embedding-atlas/) - A tool that provides interactive visualizations for large embeddings. Uses DuckDB.
 * [Cloudspecs](https://cloudspecs.fyi/) - Live visualization tool that enables cloud system architects to answer specific instance selection questions, powered by DuckDB-Wasm.
 
@@ -172,16 +172,16 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [SQLMesh](https://github.com/TobikoData/sqlmesh) ⭐ 3,360 | 🐛 309 | 🌐 Python | 📅 2026-11-23 - A next-generation data transformation and modeling framework with support for DuckDB connections for state, transformations & running unit tests locally. ([Tobiko Cloud](https://tobikodata.com))
-* [DBTrail](https://github.com/dbtrail/dbtrail) ⭐ 74 | 🐛 56 | 🌐 Go | 📅 2026-11-23 - Analytical replica for MySQL: follows the binlog like a replica and keeps the tables as Parquet snapshots in a folder or S3 bucket, with a generated `views.sql` so DuckDB queries them as tables. Also answers the same SQL on a MySQL-protocol port backed by DuckDB, and keeps every version of every row. ([dbtrail.com](https://dbtrail.com))
+* [SQLMesh](https://github.com/TobikoData/sqlmesh) ⭐ 3,361 | 🐛 305 | 🌐 Python | 📅 2026-11-23 - A next-generation data transformation and modeling framework with support for DuckDB connections for state, transformations & running unit tests locally. ([Tobiko Cloud](https://tobikodata.com))
+* [DBTrail](https://github.com/dbtrail/dbtrail) ⭐ 74 | 🐛 30 | 🌐 Go | 📅 2026-11-24 - Analytical replica for MySQL: follows the binlog like a replica and keeps the tables as Parquet snapshots in a folder or S3 bucket, with a generated `views.sql` so DuckDB queries them as tables. Also answers the same SQL on a MySQL-protocol port backed by DuckDB, and keeps every version of every row. ([dbtrail.com](https://dbtrail.com))
 
 #### Free & Open Source
 
-* [Duckle](https://github.com/SouravRoy-ETL/duckle) ⭐ 1,559 | 🐛 82 | 🌐 Rust | 📅 2026-11-20 - Local-first visual ETL/ELT studio. Drag sources, transforms and sinks onto a canvas; it compiles to plain DuckDB SQL and runs entirely on DuckDB. Open source desktop app, with a built-in MCP server for generating and running pipelines from natural language.
+* [Duckle](https://github.com/SouravRoy-ETL/duckle) ⭐ 1,561 | 🐛 84 | 🌐 Rust | 📅 2026-11-23 - Local-first visual ETL/ELT studio. Drag sources, transforms and sinks onto a canvas; it compiles to plain DuckDB SQL and runs entirely on DuckDB. Open source desktop app, with a built-in MCP server for generating and running pipelines from natural language.
 * [yato](https://github.com/Bl3f/yato) ⭐ 352 | 🐛 8 | 🌐 Python | 📅 2025-11-22 - The smallest DuckDB SQL orchestrator on Earth.
 * [DatalakeStudio](https://github.com/javitorres/datalakeStudio) ⭐ 106 | 🐛 0 | 🌐 Vue | 📅 2026-11-12 - Load, explore, transform your datasets and expose them via API. Integration with external APIs, S3, PostgreSQL and ChatGPT.
 * [ETLX](https://github.com/realdatadriven/etlx) ⭐ 57 | 🐛 0 | 🌐 Go | 📅 2026-11-11 - DuckDB-powered ETL tool written in Go, inspired by evidence.dev's syntax. It uses a structured Markdown config where heading levels define nested blocks, yaml code blocks specify metadata, and sql code blocks handle data interactions. Enables clean, code-light orchestration with minimal setup.
-* [Ternlux](https://github.com/Ternlux/ternlux) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Open-source desktop app for ETL and data analysis. Joins databases, files and APIs in one step, running the join locally in DuckDB or pushing it down to the source database. An AI assistant drafts the plan and SQL for review before anything runs, using your own API key or a local model.
+* [Ternlux](https://github.com/Ternlux/ternlux) ⭐ 27 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Open-source desktop app for ETL and data analysis. Joins databases, files and APIs in one step, running the join locally in DuckDB or pushing it down to the source database. An AI assistant drafts the plan and SQL for review before anything runs, using your own API key or a local model.
 * [AnkaFlow](https://github.com/targetta/ankaflow) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-15 - YAML-based data pipeline framework that runs both locally and fully in-browser designed for data engineers, ML teams, and SaaS developers who need flexible, SQL-powered pipelines.
 * [OndatraSQL](https://github.com/ondatra-labs/ondatrasql) ⭐ 3 | 🐛 1 | 🌐 Go | 📅 2026-11-16 - Data pipeline runtime in a single binary: SQL models run on DuckDB, with DuckLake as the catalog for snapshots, change detection and time travel. API ingestion is written in Starlark and can be recorded and replayed offline for tests. (AGPL-3.0)
 * [Renart](https://getrenart.com/) - Local-first open source data platform for SQL and Python pipelines, notebooks and dashboards, with DuckDB support and declarative workflow definitions in Git.
@@ -202,13 +202,13 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [Spice.ai](https://github.com/spiceai/spiceai) ⭐ 3,132 | 🐛 863 | 🌐 Rust | 📅 2026-11-23 - A unified SQL query interface and portable runtime to locally materialize (using an embedded DuckDB), accelerate, and query datasets from any database, data warehouse, or data lake. ([Spice.ai Cloud](https://spice.ai))
-* [Arc](https://github.com/Basekick-Labs/arc) ⭐ 696 | 🐛 44 | 🌐 Go | 📅 2026-11-22 - Time-series data warehouse built on DuckDB. ([commercial license](https://github.com/Basekick-Labs/arc) ⭐ 696 | 🐛 44 | 🌐 Go | 📅 2026-11-22)
+* [Spice.ai](https://github.com/spiceai/spiceai) ⭐ 3,132 | 🐛 911 | 🌐 Rust | 📅 2026-11-24 - A unified SQL query interface and portable runtime to locally materialize (using an embedded DuckDB), accelerate, and query datasets from any database, data warehouse, or data lake. ([Spice.ai Cloud](https://spice.ai))
+* [Arc](https://github.com/Basekick-Labs/arc) ⭐ 696 | 🐛 48 | 🌐 Go | 📅 2026-11-24 - Time-series data warehouse built on DuckDB. ([commercial license](https://github.com/Basekick-Labs/arc) ⭐ 696 | 🐛 48 | 🌐 Go | 📅 2026-11-24)
 
 #### Free & Open Source
 
 * [UniverSQL](https://github.com/buremba/universql) ⭐ 209 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2025-10-20 - An implementation of Snowflake API, enables running queries on Snowflake tables locally with DuckDB without a running warehouse.
-* [Igloo](https://github.com/akkio-inc/Igloo) ⭐ 20 | 🐛 5 | 🌐 Go | 📅 2026-11-20 - SQL data warehouse that runs queries on an embedded DuckDB over Apache Iceberg tables in your own object storage. Speaks the PostgreSQL wire protocol and runs SQL written for Snowflake.
+* [Igloo](https://github.com/akkio-inc/Igloo) ⭐ 21 | 🐛 5 | 🌐 Go | 📅 2026-11-20 - SQL data warehouse that runs queries on an embedded DuckDB over Apache Iceberg tables in your own object storage. Speaks the PostgreSQL wire protocol and runs SQL written for Snowflake.
 * [DataSpoc Lens](https://github.com/dataspoclab/dataspoc-lens) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-04-28 - Virtual warehouse over cloud Parquet. SQL shell, Jupyter/Marimo notebooks, AI natural language queries, and local cache — all powered by DuckDB.
 * [crossql](https://github.com/hamarshehmhmd/crossql) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-10 - CLI that attaches Postgres, MySQL, SQLite and DuckDB databases plus CSV/Parquet/JSON files to DuckDB read-only, so one SQL query can join across them, and snapshots named queries into a SQLite/DuckDB file or Parquet folder for BI tools. (AGPL-3.0)
 * [Hugr](https://hugr-lab.github.io/) - An data mesh platform and high-performance GraphQL backend powered by DuckDB.
@@ -227,8 +227,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Free & Open Source
 
-* [CNEquity](https://github.com/rootSunc/CNEquity) ⭐ 1,075 | 🐛 7 | 🌐 Python | 📅 2026-11-13 - Self-hosted China A-share market data lake; DuckDB views over its Parquet datasets back SQL queries from the CLI and a read-only `run_sql` tool in its MCP server for AI agents.
-* [schemagate](https://github.com/ashishsinha1602/schemagate) ⭐ 127 | 🐛 2 | 🌐 Python | 📅 2026-11-18 - Python library and MCP server for text-to-SQL agents that gives the model only the tables a question needs and the caller may read. Reflects a DuckDB file through duckdb-engine.
+* [CNEquity](https://github.com/rootSunc/CNEquity) ⭐ 1,082 | 🐛 5 | 🌐 Python | 📅 2026-11-24 - Self-hosted China A-share market data lake; DuckDB views over its Parquet datasets back SQL queries from the CLI and a read-only `run_sql` tool in its MCP server for AI agents.
+* [schemagate](https://github.com/ashishsinha1602/schemagate) ⭐ 127 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - Python library and MCP server for text-to-SQL agents that gives the model only the tables a question needs and the caller may read. Reflects a DuckDB file through duckdb-engine.
 * [sqrail](https://github.com/yhay81/sqrail) ⭐ 6 | 🐛 0 | 🌐 C++ | 📅 2026-11-15 - Single-binary C++20 CLI around embedded DuckDB that runs one read-only SQL query over explicitly bound CSV, TSV, JSON, JSONL, and Parquet files with resource limits, streaming JSONL or atomic file output, and a 195-word contract for coding agents. MIT.
 * [duckdb-vectors](https://github.com/bernard357/duckdb-vectors) ⭐ 3 | 🐛 2 | 🌐 Python | 📅 2026-11-19 - MCP or embeddable semantic-search building block for agentic systems — hybrid vector + exact-token search over a local DuckDB file, no external vector database.
 * [PocketDuck](https://github.com/mailbus/PocketDuck) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-10-18 - Single-binary backend pairing PocketBase (auth, files, realtime) with an embedded DuckDB runtime: read-only analytics API, cross-source joins over Parquet/CSV/SQLite/PostgreSQL/MySQL, and exports to Parquet, PostgreSQL and Excel.
@@ -238,8 +238,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [HitKeep](https://github.com/PascaleBeier/hitkeep) ⭐ 108 | 🐛 8 | 🌐 Go | 📅 2026-11-23 - Open-source, privacy-first web analytics for traffic, funnels, ecommerce, Search Console, and AI visibility. Runs as a single Go binary with embedded DuckDB. ([HitKeep Cloud](https://hitkeep.com/cloud))
-* [Virling](https://github.com/virling/virling) ⭐ 2 | 🐛 39 | 🌐 HTML | 📅 2026-11-23 - Open-source web analytics that credits each payment (Stripe, Paddle, Polar, Dodo Payments and others) to the visit and channel that brought it. Single Rust binary with embedded DuckDB. ([hosted](https://virling.com/pricing))
+* [HitKeep](https://github.com/PascaleBeier/hitkeep) ⭐ 108 | 🐛 5 | 🌐 Go | 📅 2026-11-23 - Open-source, privacy-first web analytics for traffic, funnels, ecommerce, Search Console, and AI visibility. Runs as a single Go binary with embedded DuckDB. ([HitKeep Cloud](https://hitkeep.com/cloud))
+* [Virling](https://github.com/virling/virling) ⭐ 2 | 🐛 38 | 🌐 HTML | 📅 2026-11-24 - Open-source web analytics that credits each payment (Stripe, Paddle, Polar, Dodo Payments and others) to the visit and channel that brought it. Single Rust binary with embedded DuckDB. ([hosted](https://virling.com/pricing))
 
 #### Free & Open Source
 
@@ -262,18 +262,18 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
-* [Tailpipe](https://github.com/turbot/tailpipe) ⭐ 586 | 🐛 8 | 🌐 Go | 📅 2026-11-23 - An open-source SIEM for instant log insights. ([commercial license](https://turbot.com/open-source))
+* [Tailpipe](https://github.com/turbot/tailpipe) ⭐ 587 | 🐛 9 | 🌐 Go | 📅 2026-11-24 - An open-source SIEM for instant log insights. ([commercial license](https://turbot.com/open-source))
 
 #### Free & Open Source
 
-* [Sloggo](https://github.com/phare/sloggo) ⭐ 467 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-26 - Minimal RFC 5424 syslog collector and viewer based on DuckDB. Runs as a single, resource-friendly process.
-* [Fanout](https://github.com/labstack/fanout) ⭐ 152 | 🐛 35 | 🌐 Go | 📅 2026-11-23 - Self-hosted OpenTelemetry backend that stores traces, logs and metrics as Parquet and queries them with embedded DuckDB. Runs as a single binary.
+* [Sloggo](https://github.com/phare/sloggo) ⭐ 468 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-26 - Minimal RFC 5424 syslog collector and viewer based on DuckDB. Runs as a single, resource-friendly process.
+* [Fanout](https://github.com/labstack/fanout) ⭐ 155 | 🐛 30 | 🌐 Go | 📅 2026-11-23 - Self-hosted OpenTelemetry backend that stores traces, logs and metrics as Parquet and queries them with embedded DuckDB. Runs as a single binary.
 
 ### Data Quality & Governance
 
 #### Free & Open Source
 
-* [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) ⭐ 81 | 🐛 3 | 🌐 Python | 📅 2026-11-20 - Open-source data quality tool that profiles tables and generates and runs data quality tests; connects to DuckDB databases and uses DuckDB to profile and test CSV, Parquet, and JSON files locally, in Amazon S3, or in Azure Blob Storage. Apache 2.0.
+* [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) ⭐ 81 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - Open-source data quality tool that profiles tables and generates and runs data quality tests; connects to DuckDB databases and uses DuckDB to profile and test CSV, Parquet, and JSON files locally, in Amazon S3, or in Azure Blob Storage. Apache 2.0.
 * [DataCharter](https://github.com/datacharter/datacharter) ⭐ 17 | 🐛 11 | 🌐 Python | 📅 2026-11-04 - Local, contract-governed data explorer. Federates files and databases (Postgres, Snowflake, BigQuery, Excel, and more) through DuckDB — SQL editor, charts, profiling — then hands AI agents a PII-masked, read-only query surface over MCP. Apache-2.0.
 * [Data Contract CLI](https://cli.datacontract.com) - Command-line tool to test data against data contracts in the Open Data Contract Standard (ODCS). Converts from and to formats such as SQL DDL, dbt, Avro, and JSON Schema. Uses DuckDB to run schema and quality checks on sources such as CSV, Parquet and JSON files (local, S3, GCS, Azure), DuckDB databases, Iceberg tables and Kafka topics. MIT.
 
@@ -285,8 +285,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Free & Open Source
 
-* [Huey](https://github.com/rpbouman/huey) ⭐ 639 | 🐛 117 | 🌐 JavaScript | 📅 2026-11-13 - Blazing-fast & intuitive pivot tables on Parquet, CSV, JSON files and DuckDB tables in the browser based on DuckDB-Wasm. open-source (MIT). Zero install!
-* [duckdb.yazi](https://github.com/wylie102/duckdb.yazi) ⭐ 194 | 🐛 16 | 🌐 Lua | 📅 2025-05-29 - Preview csv/tsv, json, and Parquet files in the yazi file manager using duckdb. View the raw data, or a "summarized" view with data-types, min, max, avg etc. for all columns.
+* [Huey](https://github.com/rpbouman/huey) ⭐ 639 | 🐛 119 | 🌐 JavaScript | 📅 2026-11-13 - Blazing-fast & intuitive pivot tables on Parquet, CSV, JSON files and DuckDB tables in the browser based on DuckDB-Wasm. open-source (MIT). Zero install!
+* [duckdb.yazi](https://github.com/wylie102/duckdb.yazi) ⭐ 193 | 🐛 16 | 🌐 Lua | 📅 2025-05-29 - Preview csv/tsv, json, and Parquet files in the yazi file manager using duckdb. View the raw data, or a "summarized" view with data-types, min, max, avg etc. for all columns.
 * [ADPivot](https://github.com/danilo-css/analytics-data-pivot) ⭐ 24 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-27 - No code tool built on top of DuckDB-Wasm and Pyodide that helps build pivot tables from databases of any size with a few clicks.
 * [Folio](https://github.com/jakubro/folio) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18 - Serves a folder of markdown and data files as browser pages, using DuckDB to open CSV, JSON Lines, Parquet and DuckDB files as sortable tables and to run SQL written in the documents. GPL-3.0.
 * [Parquet Explorer](https://marketplace.visualstudio.com/items?itemName=AdamViola.parquet-explorer) - Visual Studio Code extension for exploring Parquet files with SQL, powered by DuckDB.
@@ -306,8 +306,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Free & Open Source
 
-* [SQLGlot](https://github.com/tobymao/sqlglot) ⭐ 9,808 | 🐛 17 | 🌐 Python | 📅 2026-11-21 - Python transpiler that translates between 24 different SQL dialects including DuckDB.
-* [geol](https://github.com/opt-nc/geol) ⭐ 11 | 🐛 15 | 🌐 HTML | 📅 2026-11-22 - A command line tool to efficiently show end-of-life dates for a number of products in your terminal using the [`endoflife.date`](https://endoflife.date) API, makes it possible to export the whole `endoflife.date` database as a fully featured DuckDB file.
+* [SQLGlot](https://github.com/tobymao/sqlglot) ⭐ 9,813 | 🐛 15 | 🌐 Python | 📅 2026-11-24 - Python transpiler that translates between 24 different SQL dialects including DuckDB.
+* [geol](https://github.com/opt-nc/geol) ⭐ 11 | 🐛 15 | 🌐 HTML | 📅 2026-11-24 - A command line tool to efficiently show end-of-life dates for a number of products in your terminal using the [`endoflife.date`](https://endoflife.date) API, makes it possible to export the whole `endoflife.date` database as a fully featured DuckDB file.
 * [Malloy](https://www.malloydata.dev/) - Malloy is an experimental language for describing data relationships and transformations. Malloy connects to BigQuery, Snowflake, Trino, and Postgres, and natively supports DuckDB.
 
 #### Free (Proprietary / Source-Available)
@@ -318,8 +318,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Free & Open Source
 
-* [Duckle](https://github.com/SouravRoy-ETL/duckle) ⭐ 1,559 | 🐛 82 | 🌐 Rust | 📅 2026-11-20 - Local-first visual ETL/ELT studio. Drag sources, transforms and sinks onto a canvas; it compiles to plain DuckDB SQL and runs entirely on DuckDB. Open source desktop app, with a built-in MCP server for generating and running pipelines from natural language.
-* [HitKeep](https://github.com/PascaleBeier/hitkeep) ⭐ 108 | 🐛 8 | 🌐 Go | 📅 2026-11-23 - Open-source, privacy-first web analytics for traffic, funnels, ecommerce, Search Console, and AI visibility. Runs as a single Go binary with embedded DuckDB.
+* [Duckle](https://github.com/SouravRoy-ETL/duckle) ⭐ 1,561 | 🐛 84 | 🌐 Rust | 📅 2026-11-23 - Local-first visual ETL/ELT studio. Drag sources, transforms and sinks onto a canvas; it compiles to plain DuckDB SQL and runs entirely on DuckDB. Open source desktop app, with a built-in MCP server for generating and running pipelines from natural language.
+* [HitKeep](https://github.com/PascaleBeier/hitkeep) ⭐ 108 | 🐛 5 | 🌐 Go | 📅 2026-11-23 - Open-source, privacy-first web analytics for traffic, funnels, ecommerce, Search Console, and AI visibility. Runs as a single Go binary with embedded DuckDB.
 * [ReportBurster](https://github.com/flowkraft/reportburster) ⭐ 81 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-18 - Business Intelligence Done Right - ReportBurster uses DuckDB as its in-process analytics database engine, and for larger workloads, supports ClickHouse too.
 * [connections.duckdb](https://github.com/tomjakubowski/connections.duckdb) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-03-06 - Play the New York Times Connections Puzzle with DuckDB.
 * [DataCharter](https://github.com/datacharter/datacharter) ⭐ 17 | 🐛 11 | 🌐 Python | 📅 2026-11-04 - Local, contract-governed data explorer. Federates files and databases (Postgres, Snowflake, BigQuery, Excel, and more) through DuckDB — SQL editor, charts, profiling — then hands AI agents a PII-masked, read-only query surface over MCP. Apache-2.0.
@@ -345,19 +345,19 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ## Libraries Powered by DuckDB
 
-* [smallpond](https://github.com/deepseek-ai/smallpond) ⭐ 5,035 | 🐛 38 | 🌐 Python | 📅 2025-03-05 - A distributed data processing framework by DeepSeek built on DuckDB and 3FS.
-* [Splink](http://github.com/moj-analytical-services/splink) ⭐ 2,594 | 🐛 222 | 🌐 Python | 📅 2026-11-11 - A free Python library for fast, accurate data deduplication and record linkage.
+* [smallpond](https://github.com/deepseek-ai/smallpond) ⭐ 5,035 | 🐛 36 | 🌐 Python | 📅 2025-03-05 - A distributed data processing framework by DeepSeek built on DuckDB and 3FS.
+* [Splink](http://github.com/moj-analytical-services/splink) ⭐ 2,597 | 🐛 221 | 🌐 Python | 📅 2026-11-11 - A free Python library for fast, accurate data deduplication and record linkage.
 * [Fugue](https://github.com/fugue-project/fugue/) ⭐ 2,168 | 🐛 53 | 🌐 Python | 📅 2026-11-12 - A unified interface for distributed computing. Fugue executes SQL, Python, Pandas, and Polars code on Spark, Dask and Ray without any rewrites.
-* [Narwhals](https://github.com/narwhals-dev/narwhals) ⭐ 1,756 | 🐛 271 | 🌐 Python | 📅 2026-11-22 - Lightweight and extensible compatibility layer between dataframe libraries, supports DuckDB.
-* [AVA](https://github.com/antvis/AVA) ⭐ 1,671 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-19 - A TypeScript framework for natural-language data analysis and visualization, using DuckDB for SQL execution and data profiling in Node.js.
+* [Narwhals](https://github.com/narwhals-dev/narwhals) ⭐ 1,756 | 🐛 273 | 🌐 Python | 📅 2026-11-23 - Lightweight and extensible compatibility layer between dataframe libraries, supports DuckDB.
+* [AVA](https://github.com/antvis/AVA) ⭐ 1,673 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-23 - A TypeScript framework for natural-language data analysis and visualization, using DuckDB for SQL execution and data profiling in Node.js.
 * [BemiDB](https://github.com/BemiHQ/BemiDB) ⭐ 1,532 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-13 - PostgreSQL read replica optimized for analytics, using DuckDB.
 * [SQLProvider](https://github.com/fsprojects/SQLProvider) ⭐ 626 | 🐛 55 | 🌐 F# | 📅 2026-11-22 - F# type provider for SQL databases with a DuckDB provider (SQLProvider.DuckDb): typed LINQ queries and CRUD over the database schema.
-* [SQLFrame](https://github.com/eakmanrq/sqlframe) ⭐ 545 | 🐛 23 | 🌐 Python | 📅 2026-11-22 - Implements the PySpark DataFrame API in order to enable running transformation pipelines directly on database engines such as DuckDB.
+* [SQLFrame](https://github.com/eakmanrq/sqlframe) ⭐ 545 | 🐛 24 | 🌐 Python | 📅 2026-11-24 - Implements the PySpark DataFrame API in order to enable running transformation pipelines directly on database engines such as DuckDB.
 * [duckdb\_fdw](https://github.com/alitrack/duckdb_fdw) ⭐ 415 | 🐛 0 | 🌐 C | 📅 2026-11-18 - DuckDB Foreign Data Wrapper for PostgreSQL.
 * [QuackOSM](https://github.com/kraina-ai/quackosm) ⭐ 382 | 🐛 25 | 🌐 Python | 📅 2026-11-20 - A Python library for downloading and transforming raw OpenStreetMap data into GeoParquet files.
-* [Simple-data-analysis](https://github.com/nshiab/simple-data-analysis) ⭐ 359 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-19 - Easy-to-use and high-performance JavaScript library for data analysis.
-* [Vane](https://github.com/AstroVela/vane) ⭐ 151 | 🐛 247 | 🌐 Python | 📅 2026-11-08 - A multimodal-native engine for AI workloads, built on a DuckDB fork with Python and SQL interfaces.
-* [flapi](https://github.com/DataZooDE/flapi) ⭐ 75 | 🐛 10 | 🌐 C++ | 📅 2026-11-22 - An API Framework that heavily relies on the power of DuckDB and DuckDB extensions. Ready to build performant and cost-efficient APIs on top of BigQuery or Snowflake for AI Agents and Data Apps.
+* [Simple-data-analysis](https://github.com/nshiab/simple-data-analysis) ⭐ 359 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-19 - Easy-to-use and high-performance JavaScript library for data analysis.
+* [Vane](https://github.com/AstroVela/vane) ⭐ 151 | 🐛 249 | 🌐 Python | 📅 2026-11-24 - A multimodal-native engine for AI workloads, built on a DuckDB fork with Python and SQL interfaces.
+* [flapi](https://github.com/DataZooDE/flapi) ⭐ 75 | 🐛 8 | 🌐 C++ | 📅 2026-11-23 - An API Framework that heavily relies on the power of DuckDB and DuckDB extensions. Ready to build performant and cost-efficient APIs on top of BigQuery or Snowflake for AI Agents and Data Apps.
 * [jsqltranspiler](https://github.com/starlake-ai/jsqltranspiler) ⭐ 73 | 🐛 18 | 🌐 Java | 📅 2026-11-18 - Rewrite BigQuery, Redshift, Snowflake and Databricks queries into DuckDB-compatible SQL.
 * [Snowflake Emulator](https://github.com/nnnkkk7/snowflake-emulator) ⭐ 59 | 🐛 10 | 🌐 Go | 📅 2026-10-17 - A lightweight Snowflake emulator built with Go and DuckDB for local development and testing.
 * [DuckDB.EFCoreProvider](https://github.com/skuirrels/DuckDB.EFCoreProvider) ⭐ 20 | 🐛 2 | 🌐 C# | 📅 2026-11-20 - Entity Framework Core provider for DuckDB and DuckLake, with LINQ, writes, migrations, bulk ingestion, and Parquet-backed tiered storage for .NET.
@@ -375,7 +375,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 ### Web Clients (WebAssembly)
 
 * [Preswald](https://github.com/StructuredLabs/preswald) ⭐ 4,266 | 🐛 328 | 🌐 Python | 📅 2026-06-11 - WASM packager for Python-based interactive data apps.
-* [Duck-UI](https://github.com/caioricciuti/duck-ui) ⭐ 661 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20 - Duck-UI is a web-based interface for interacting with DuckDB with a SQL editor, data import/export, data explorer, query history, theme toggle and keyboard shortcuts.
+* [Duck-UI](https://github.com/caioricciuti/duck-ui) ⭐ 662 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20 - Duck-UI is a web-based interface for interacting with DuckDB with a SQL editor, data import/export, data explorer, query history, theme toggle and keyboard shortcuts.
 * [Medama](https://github.com/medama-io/medama) ⭐ 646 | 🐛 37 | 🌐 Go | 📅 2026-11-05 - Self-hostable, privacy-focused website analytics.
 * [QuackDB](https://github.com/mattf96s/QuackDB) ⭐ 202 | 🐛 6 | 🌐 TypeScript | 📅 2026-07-01 - Open-source in-browser DuckDB SQL playground and editor.
 * [DuckQuery](https://github.com/Chenkeliang/duckdb-query) ⭐ 50 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-21 - Open-source visual SQL workbench to query local files (CSV/Excel/Parquet/JSON) and remote databases (MySQL/PostgreSQL) in one cross-source JOIN, plus AI text-to-SQL. Browser demo runs on DuckDB-Wasm; the full version self-hosts via Docker.
@@ -400,20 +400,20 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ## SQL Clients and IDE that Support DuckDB
 
-* [Tabularis](https://github.com/TabularisDB/tabularis) ⭐ 5,522 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-22 - Free, open-source desktop SQL client for Windows, macOS and Linux. Its installable DuckDB plugin supports local and in-memory databases, schema browsing, SQL queries and row editing.
+* [Tabularis](https://github.com/TabularisDB/tabularis) ⭐ 5,531 | 🐛 136 | 🌐 TypeScript | 📅 2026-11-23 - Free, open-source desktop SQL client for Windows, macOS and Linux. Its installable DuckDB plugin supports local and in-memory databases, schema browsing, SQL queries and row editing.
 * [rainfrog](https://github.com/achristmascarl/rainfrog) ⭐ 5,418 | 🐛 19 | 🌐 Rust | 📅 2026-11-20 - A database TUI with experimental support for DuckDB.
-* [LibreDB Studio](https://github.com/libredb/libredb-studio) ⭐ 1,362 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-23 - Browser-based SQL IDE that opens DuckDB database files alongside PostgreSQL, MySQL, ClickHouse and other engines, with a schema explorer and JSON EXPLAIN plans. MIT licensed, runs as a container or Helm chart.
-* [Duckling](https://github.com/l1xnan/duckling) ⭐ 585 | 🐛 63 | 🌐 TypeScript | 📅 2026-11-02 - A fast viewer for CSV/Parquet files and DuckDB/SQLite, based on Tauri.
-* [rsql](https://github.com/theseus-rs/rsql) ⭐ 459 | 🐛 10 | 🌐 Rust | 📅 2026-11-06 - CLI for DuckDB, LibSQL, MariaDB, MySQL, PostgreSQL, SQLite3 and SQL Server.
+* [LibreDB Studio](https://github.com/libredb/libredb-studio) ⭐ 1,365 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-24 - Browser-based SQL IDE that opens DuckDB database files alongside PostgreSQL, MySQL, ClickHouse and other engines, with a schema explorer and JSON EXPLAIN plans. MIT licensed, runs as a container or Helm chart.
+* [Duckling](https://github.com/l1xnan/duckling) ⭐ 585 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-02 - A fast viewer for CSV/Parquet files and DuckDB/SQLite, based on Tauri.
+* [rsql](https://github.com/theseus-rs/rsql) ⭐ 460 | 🐛 10 | 🌐 Rust | 📅 2026-11-06 - CLI for DuckDB, LibSQL, MariaDB, MySQL, PostgreSQL, SQLite3 and SQL Server.
 * [OrcaQ](https://github.com/cin12211/orca-q) ⭐ 229 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-08 - Free, open-source (MIT) desktop database editor that opens DuckDB files alongside PostgreSQL, MySQL, SQLite and more, with streamed query results, schema diff between two DuckDB files and a read-only MCP server.
 * [QoreDB](https://github.com/QoreDB/QoreDB) ⭐ 158 | 🐛 4 | 🌐 Rust | 📅 2026-11-20 - Open-core desktop SQL client built with Rust and Tauri that opens DuckDB files and MotherDuck databases and queries local CSV and Parquet files. Its paid tier uses DuckDB to join data across connections to other databases.
 * [DuckDB SQL Tools](https://marketplace.visualstudio.com/items?itemName=RandomFractalsInc.duckdb-sql-tools) - Free DuckDB SQL Tools for VS Code IDE. [Premium version available](https://github.com/RandomFractals/pro-data-tools/blob/main/duckdb-tools.md#duckdb-pro-tools) ⭐ 43 | 🐛 2 | 📅 2024-07-14 with advanced features.
-* [DBine](https://github.com/addlayer-io/dbine) ⭐ 41 | 🐛 3 | 🌐 Rust | 📅 2026-11-22 - Free, open-source (Apache 2.0) desktop database manager for macOS, Windows and Linux. It opens DuckDB databases alongside 130+ databases and cloud services, and its notebooks join query results from several databases locally with DuckDB SQL.
-* [DuckLocal](https://github.com/JetSquirrel/DuckLocal) ⭐ 35 | 🐛 6 | 🌐 Rust | 📅 2026-11-22 - Open-source desktop workspace built on DuckDB for querying local CSV, Parquet, JSON, Excel, and DuckDB files, with a SQL editor, visualizations, and interactive dashboards.
+* [DBine](https://github.com/addlayer-io/dbine) ⭐ 41 | 🐛 6 | 🌐 Rust | 📅 2026-11-24 - Free, open-source (Apache 2.0) desktop database manager for macOS, Windows and Linux. It opens DuckDB databases alongside 130+ databases and cloud services, and its notebooks join query results from several databases locally with DuckDB SQL.
+* [DuckLocal](https://github.com/JetSquirrel/DuckLocal) ⭐ 35 | 🐛 5 | 🌐 Rust | 📅 2026-11-24 - Open-source desktop workspace built on DuckDB for querying local CSV, Parquet, JSON, Excel, and DuckDB files, with a SQL editor, visualizations, and interactive dashboards.
 * [tuitab](https://github.com/denisotree/tuitab) ⭐ 31 | 🐛 0 | 🌐 Rust | 📅 2026-11-17 - A Rust TUI for fast, in-depth analytics on large datasets (CSV, JSON, Parquet, Excel, SQLite) powered by DuckDB.
 * [NiceDB](https://github.com/maxib0n/NiceDB) ⭐ 17 | 🐛 0 | 🌐 Rust | 📅 2026-11-15 - Open-source desktop database client with DuckDB support, including query plans and Parquet import and export.
 * [AmoxSQL](https://github.com/DSandovalFlavio/AmoxSQL) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-19 - The Modern Codex for Local Data Analysis. A high-performance, local-first IDE built specifically for DuckDB.
-* [DGopher](https://github.com/saanuregh/dgopher) ⭐ 10 | 🐛 1 | 🌐 Go | 📅 2026-11-19 - Free, open-source native desktop database client with DuckDB built in that also connects to PostgreSQL, MySQL, ClickHouse, SQLite and Redis. Drop a CSV, Parquet or JSON file on the window to query it in place. Apache 2.0 licensed, for Linux, macOS and Windows.
+* [DGopher](https://github.com/saanuregh/dgopher) ⭐ 11 | 🐛 1 | 🌐 Go | 📅 2026-11-19 - Free, open-source native desktop database client with DuckDB built in that also connects to PostgreSQL, MySQL, ClickHouse, SQLite and Redis. Drop a CSV, Parquet or JSON file on the window to query it in place. Apache 2.0 licensed, for Linux, macOS and Windows.
 * [Pilotbase](https://github.com/icedsg/pilotbase) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-06 - Database client that opens DuckDB files alongside PostgreSQL, MySQL, SQLite, MongoDB and vector databases, with a SQL editor, schema tree and SQL export. MIT licensed, runs in Docker or as a desktop app.
 * [Harlequin](https://harlequin.sh) - The DuckDB IDE (TUI) for your terminal.
 * [qStudio](https://www.timestored.com/qstudio/) - A free SQL tool specialized for data analysts. It runs on every operating system and allows easy browsing of tables and charting of results.
@@ -438,7 +438,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ## Projects Powered by DuckDB
 
-* [msgvault](https://github.com/wesm/msgvault) ⭐ 2,209 | 🐛 266 | 🌐 Go | 📅 2026-11-22 - Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB.
+* [msgvault](https://github.com/wesm/msgvault) ⭐ 2,212 | 🐛 237 | 🌐 Go | 📅 2026-11-24 - Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB.
 * [NBA Monte Carlo](https://github.com/matsonj/nba-monte-carlo) ⭐ 609 | 🐛 1 | 🌐 Python | 📅 2026-11-12 - Monte Carlo simulation of the NBA season, leveraging Meltano, dbt, DuckDB and Evidence.
 * [`transfermarkt-datasets`](https://github.com/dcaribou/transfermarkt-datasets) ⭐ 530 | 🐛 51 | 🌐 Python | 📅 2026-09-05 - Curated football datasets from [Transfermarkt](https://www.transfermarkt.co.uk/).
 * [Datadex](https://github.com/davidgasquez/datadex/) ⭐ 318 | 🐛 1 | 🌐 HTML | 📅 2026-11-03 - Open-source and local-friendly data platform to collaborate on Open Data using DuckDB, Dagster, dbt, and Quarto.
@@ -446,11 +446,11 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 * [duckdb-embedding-search](https://github.com/patricktrainer/duckdb-embedding-search) ⭐ 153 | 🐛 4 | 🌐 Python | 📅 2024-10-30 - A search engine for DuckDB that uses embedding vectors to find similar documents.
 * [duckdb-claude-slack](https://github.com/sidequery/duckdb-claude-slack) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2025-12-10 - A Slack data analysis agent powered by DuckDB and Claude Code.
 * [PyStack't](https://github.com/LienBosmans/pystackt) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-01-12 - Python package that supports data preparation for object-centric process mining.
-* [SixSentences](https://github.com/SixSentences/sixsentences) ⭐ 7 | 🐛 92 | 🌐 Python | 📅 2026-11-17 - Self-hostable research workspace that compiles boolean literature-search queries to SQL and runs them offline with DuckDB over versioned Parquet snapshots of a scholarly corpus.
+* [SixSentences](https://github.com/SixSentences/sixsentences) ⭐ 7 | 🐛 92 | 🌐 Python | 📅 2026-11-23 - Self-hostable research workspace that compiles boolean literature-search queries to SQL and runs them offline with DuckDB over versioned Parquet snapshots of a scholarly corpus.
 * [GitHub Repo Analytics](https://github.com/exmergo/github-repo-analytics) ⭐ 7 | 🐛 16 | 🌐 Python | 📅 2026-11-21 - GitHub Actions template that collects a repository's traffic, stars, downloads, and issue/PR activity into a DuckDB file, modeled with dbt and MetricFlow, keeping traffic history beyond GitHub's 14-day limit.
 * [datagenerator2](https://github.com/uwegeercken/datagenerator2) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2026-05-01 - Generates random data, allowing to define dependencies between individual fields and varying/definable distribution of field values.
-* [dlt-dbt-duckdb-evidence](https://github.com/Ddscully/dlt-dbt-duckdb-evidence) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-11-18 - End-to-end pipeline over seven public data sources in a single DuckDB file, using dlt, dbt, Polars, Dagster and Evidence. Rebuilds from live sources on every push and publishes the DuckDB file and per-table Parquet monthly.
-* [GTFS Scorecard](https://github.com/ChelseaKR/gtfs-scorecard) ⭐ 1 | 🐛 26 | 🌐 HTML | 📅 2026-11-22 - Data-quality grades for 2,400+ public transit (GTFS) feed records. DuckDB builds the cross-agency query layer and a public Parquet table that DuckDB can query over HTTP, and the site's SQL page runs DuckDB-WASM in the browser.
+* [dlt-dbt-duckdb-evidence](https://github.com/Ddscully/dlt-dbt-duckdb-evidence) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2026-11-18 - End-to-end pipeline over seven public data sources in a single DuckDB file, using dlt, dbt, Polars, Dagster and Evidence. Rebuilds from live sources on every push and publishes the DuckDB file and per-table Parquet monthly.
+* [GTFS Scorecard](https://github.com/ChelseaKR/gtfs-scorecard) ⭐ 1 | 🐛 26 | 🌐 HTML | 📅 2026-11-24 - Data-quality grades for 2,400+ public transit (GTFS) feed records. DuckDB builds the cross-agency query layer and a public Parquet table that DuckDB can query over HTTP, and the site's SQL page runs DuckDB-WASM in the browser.
 * [Overture Places UA](https://github.com/xtrustinfo/overture-places-ua) ⭐ 0 | 🐛 0 | 🌐 Shell | 📅 2026-08-05 - Extract all Ukrainian POIs from Overture Maps releases into CSV or Parquet with a single DuckDB query.
 * [PH Catalog](https://github.com/sarthakagrawal927/ph-catalog) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-16 - Resumable local Product Hunt catalogue and analytics pipeline that normalizes records into DuckDB and exports verified Parquet snapshots.
 * [AskCSV](https://github.com/Sahilll15/askcsv) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-08 - Ask questions about a CSV in plain English. The file is loaded into DuckDB-WASM in the browser, a model writes a read-only DuckDB query from the schema alone, and failed queries are repaired automatically.
@@ -463,18 +463,18 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ## Integrations
 
-* [MindsDB](https://github.com/mindsdb/mindsdb) ⭐ 39,877 | 🐛 6 | 🌐 Makefile | 📅 2026-10-23 - The platform for customizing AI from enterprise data. [MindsDB integrates with DuckDB](https://docs.mindsdb.com/integrations/data-integrations/duckdb), making data from DuckDB accessible to a diverse range of AI/ML models.
-* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,050 | 🐛 35 | 🌐 Go | 📅 2026-11-22 - CLI tool to copy data between databases and SaaS sources, with DuckDB supported as both a source and a destination.
+* [MindsDB](https://github.com/mindsdb/mindsdb) ⭐ 39,885 | 🐛 6 | 🌐 Makefile | 📅 2026-10-23 - The platform for customizing AI from enterprise data. [MindsDB integrates with DuckDB](https://docs.mindsdb.com/integrations/data-integrations/duckdb), making data from DuckDB accessible to a diverse range of AI/ML models.
+* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,052 | 🐛 34 | 🌐 Go | 📅 2026-11-23 - CLI tool to copy data between databases and SaaS sources, with DuckDB supported as both a source and a destination.
 * [manifold-sql (DuckDB for Java)](https://github.com/manifold-systems/manifold/blob/master/docs/articles/duckdb_info.md) ⭐ 2,765 | 🐛 115 | 🌐 Java | 📅 2026-10-28 - Use native DuckDB SQL of any complexity directly & type-safely in Java source with comprehensive IntelliJ support.
-* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,816 | 🐛 75 | 🌐 Go | 📅 2026-11-22 - Data pipeline CLI that runs SQL and Python transformations with built-in quality checks, using DuckDB as one of its supported platforms.
-* [dbt-duckdb](https://github.com/jwills/dbt-duckdb) ⭐ 1,375 | 🐛 48 | 🌐 Python | 📅 2026-11-20 - DuckDB dbt adapter.
+* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,817 | 🐛 87 | 🌐 Go | 📅 2026-11-24 - Data pipeline CLI that runs SQL and Python transformations with built-in quality checks, using DuckDB as one of its supported platforms.
+* [dbt-duckdb](https://github.com/jwills/dbt-duckdb) ⭐ 1,376 | 🐛 50 | 🌐 Python | 📅 2026-11-23 - DuckDB dbt adapter.
 * [SQLFlow](https://github.com/turbolytics/sql-flow) ⭐ 808 | 🐛 94 | 🌐 Go | 📅 2026-11-21 - Enables SQL-based stream processing, powered by DuckDB.
-* [Filament MotherDuck sink](https://github.com/galaxy-io/filament/blob/main/docs/pages/connectors/sinks/motherduck.mdx) ⭐ 339 | 🐛 55 | 🌐 Go | 📅 2026-11-22 - Load data from databases and SaaS APIs to MotherDuck with Filament, using full, incremental or CDC replication. Writes through DuckDB's native MotherDuck extension and appender.
-* [metabase\_duckdb\_driver](https://github.com/MotherDuck-Open-Source/metabase_duckdb_driver) ⭐ 177 | 🐛 10 | 🌐 Clojure | 📅 2026-11-03 - Metabase DuckDB Driver shipped as 3rd party plugin.
+* [Filament MotherDuck sink](https://github.com/galaxy-io/filament/blob/main/docs/pages/connectors/sinks/motherduck.mdx) ⭐ 348 | 🐛 58 | 🌐 Go | 📅 2026-11-24 - Load data from databases and SaaS APIs to MotherDuck with Filament, using full, incremental or CDC replication. Writes through DuckDB's native MotherDuck extension and appender.
+* [metabase\_duckdb\_driver](https://github.com/MotherDuck-Open-Source/metabase_duckdb_driver) ⭐ 177 | 🐛 11 | 🌐 Clojure | 📅 2026-11-23 - Metabase DuckDB Driver shipped as 3rd party plugin.
 * [xlDuckDb](https://github.com/RusselWebber/xlDuckDb) ⭐ 174 | 🐛 0 | 🌐 C# | 📅 2026-10-01 - Excel addin to run DuckDB queries in Excel.
 * [kwack](https://github.com/rayokota/kwack) ⭐ 157 | 🐛 12 | 🌐 Java | 📅 2026-10-23 - In-Memory Analytics for Kafka using DuckDB.
-* [Sidemantic](https://github.com/sidequery/sidemantic) ⭐ 143 | 🐛 0 | 🌐 Python | 📅 2026-11-14 - A semantic layer with DuckDB integration.
-* [OrionBelt Semantic Layer](https://github.com/ralfbecher/orionbelt-semantic-layer) ⭐ 104 | 🐛 1 | 🌐 Python | 📅 2026-11-20 - Open-source semantic sidecar that compiles YAML semantic models to optimized SQL across 8 engines including DuckDB. Ships with an `ob-duckdb` driver, REST + Arrow Flight SQL + Postgres wire surfaces, and a baked-in DuckDB quickstart on Colab.
+* [Sidemantic](https://github.com/sidequery/sidemantic) ⭐ 143 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - A semantic layer with DuckDB integration.
+* [OrionBelt Semantic Layer](https://github.com/ralfbecher/orionbelt-semantic-layer) ⭐ 104 | 🐛 1 | 🌐 Python | 📅 2026-11-23 - Open-source semantic sidecar that compiles YAML semantic models to optimized SQL across 8 engines including DuckDB. Ships with an `ob-duckdb` driver, REST + Arrow Flight SQL + Postgres wire surfaces, and a baked-in DuckDB quickstart on Colab.
 * [duckdb-power-query-connector](https://github.com/MotherDuck-Open-Source/duckdb-power-query-connector) ⭐ 92 | 🐛 3 | 🌐 Power Query | 📅 2026-11-05 - DuckDB Power Query Custom Connector.
 * [PSDuckDB](https://github.com/dfinke/PSDuckDB) ⭐ 65 | 🐛 2 | 🌐 PowerShell | 📅 2024-09-10 - A PowerShell module for DuckDB integration.
 * [nf-sqldb](https://github.com/nextflow-io/nf-sqldb) ⭐ 32 | 🐛 8 | 🌐 Groovy | 📅 2026-11-13 - This plugin provides support for interacting with SQL databases in Nextflow scripts.
@@ -485,7 +485,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 * [DuckDBExcelAddin](https://github.com/sonhn85/DuckDBExcelAddin) ⭐ 16 | 🐛 0 | 🌐 C | 📅 2026-11-16 - A native Microsoft Excel XLL add-in for querying Excel ranges with DuckDB SQL and parameter binding. Supports DuckDB 2.0.
 * [Scherlok](https://github.com/rbmuller/scherlok) ⭐ 14 | 🐛 8 | 🌐 Python | 📅 2026-11-18 - Data quality monitoring CLI that profiles tables and detects anomalies (volume, freshness, schema drift, NULL rates, distributions) without configuration; DuckDB is one of its connectors and backs its built-in demo.
 * [DuckDB VBA](https://github.com/EtienneLenoir/duckdb-vba) ⭐ 13 | 🐛 0 | 🌐 VBA | 📅 2026-06-11 - Excel/VBA integration for DuckDB using the native C API through a lightweight DLL bridge. Supports Range/Array ingestion, dictionary lookups, Parquet/CSV/JSON workflows, SQLite/PostgreSQL connectivity, and Access-to-DuckDB migration.
-* [omniload](https://github.com/panodata/omniload) ⭐ 6 | 🐛 49 | 🌐 Python | 📅 2026-11-23 - Polyglot data loader for ETL, warehousing and more, based on dlt. Supports 140+ source/destination adapters. Derived from ingestr v0 (MIT).
+* [omniload](https://github.com/panodata/omniload) ⭐ 6 | 🐛 49 | 🌐 Python | 📅 2026-11-24 - Polyglot data loader for ETL, warehousing and more, based on dlt. Supports 140+ source/destination adapters. Derived from ingestr v0 (MIT).
 * [semlayer](https://github.com/semlayer-dev/semlayer) ⭐ 5 | 🐛 2 | 🌐 Python | 📅 2026-11-19 - Infers a semantic layer (join keys, measures, required filters) from a DuckDB file with `semlayer infer duckdb:<file>` and serves it to AI agents over MCP. Also reads Snowflake, BigQuery and PostgreSQL.
 * [data load tool - DuckDB destination](https://dlthub.com/docs/dlt-ecosystem/destinations/duckdb) - Extract and load data from APIs to DuckDB using dlt.
 * [target-duckdb](https://hub.meltano.com/loaders/target-duckdb/) - Load data to DuckDB based on Singer spec.
@@ -503,18 +503,18 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 ## Client-Server Setups
 
 * [AliSQL](https://github.com/alibaba/AliSQL) ⭐ 5,992 | 🐛 14 | 🌐 C++ | 📅 2026-10-16 - A MySQL branch originated from Alibaba Group. Integrates DuckDB as a native storage engine.
-* [pg\_duckdb](https://github.com/duckdb/pg_duckdb) ⭐ 3,318 | 🐛 116 | 🌐 C++ | 📅 2026-11-22 - DuckDB-powered PostgreSQL for high-performance apps & analytics.
-* [pg\_mooncake](https://github.com/Mooncake-Labs/pg_mooncake) ⭐ 2,014 | 🐛 17 | 🌐 Rust | 📅 2026-11-17 - A PostgreSQL extension that adds native column store tables with DuckDB.
-* [pg\_lake](https://github.com/snowflake-labs/pg_lake) ⭐ 1,674 | 🐛 142 | 🌐 Python | 📅 2026-11-22 - `pg_lake` integrates Iceberg and data lake files into Postgres. Uses DuckDB to execute queries.
-* [MyDuck Server](https://github.com/apecloud/myduckserver) ⭐ 595 | 🐛 43 | 🌐 Go | 📅 2026-09-19 - A server wrapping DuckDB with MySQL and PostgreSQL wire protocol support.
+* [pg\_duckdb](https://github.com/duckdb/pg_duckdb) ⭐ 3,318 | 🐛 116 | 🌐 C++ | 📅 2026-11-23 - DuckDB-powered PostgreSQL for high-performance apps & analytics.
+* [pg\_mooncake](https://github.com/Mooncake-Labs/pg_mooncake) ⭐ 2,013 | 🐛 17 | 🌐 Rust | 📅 2026-11-17 - A PostgreSQL extension that adds native column store tables with DuckDB.
+* [pg\_lake](https://github.com/snowflake-labs/pg_lake) ⭐ 1,674 | 🐛 141 | 🌐 Python | 📅 2026-11-23 - `pg_lake` integrates Iceberg and data lake files into Postgres. Uses DuckDB to execute queries.
+* [MyDuck Server](https://github.com/apecloud/myduckserver) ⭐ 595 | 🐛 40 | 🌐 Go | 📅 2026-09-19 - A server wrapping DuckDB with MySQL and PostgreSQL wire protocol support.
 * [pg\_analytics](https://github.com/paradedb/pg_analytics) ⚠️ Archived - PostgreSQL extension embedding DuckDB-in-PostgreSQL for fast on-disk and remote object storage analytics from Postgres. Built as a Foreign Data Wrapper with full query pushdown to DuckDB. Integrates easily with ParadeDB.
 * [GizmoSQL - Arrow Flight SQL Server](https://github.com/gizmodata/gizmosql) ⭐ 378 | 🐛 1 | 🌐 C++ | 📅 2026-11-10 - A C++ implementation of the [Arrow Flight SQL protocol](https://arrow.apache.org/docs/format/FlightSql.html) that runs in a client-server setup with DuckDB or SQLite as backends.
-* [Quack on Demand](https://github.com/starlake-ai/qod) ⭐ 155 | 🐛 19 | 🌐 Scala | 📅 2026-11-22 - Multi-tenant gateway serving DuckDB and DuckLake over Arrow Flight SQL and DuckDB's native Quack protocol, with pluggable authentication (DB/JWT/OIDC), table-, row- and column-level security, and read/write-aware routing across pools of DuckDB nodes.
+* [Quack on Demand](https://github.com/starlake-ai/qod) ⭐ 156 | 🐛 24 | 🌐 Scala | 📅 2026-11-23 - Multi-tenant gateway serving DuckDB and DuckLake over Arrow Flight SQL and DuckDB's native Quack protocol, with pluggable authentication (DB/JWT/OIDC), table-, row- and column-level security, and read/write-aware routing across pools of DuckDB nodes.
 * [Porter](https://github.com/TFMV/porter) ⭐ 151 | 🐛 5 | 🌐 Go | 📅 2026-09-02 - A Go-based implementation of a DuckDB Arrow Flight SQL Server.
 * [ducktape](https://github.com/artie-labs/ducktape) ⭐ 69 | 🐛 8 | 🌐 Go | 📅 2026-11-20 - Lightweight REST API for DuckDB with HTTP/2 streaming support.
-* [Hardcharger](https://github.com/gizmodata/hardcharger) ⭐ 27 | 🐛 21 | 🌐 HTML | 📅 2026-11-22 - An open-source DuckDB server using [Chargewire](https://github.com/gizmodata/chargewire) ⭐ 5 | 🐛 3 | 🌐 C++ | 📅 2026-11-22 (HTTP and Apache Arrow), with authentication, concurrent sessions, a desktop app for macOS and Windows, and ADBC, JDBC, ODBC, and JavaScript clients.
+* [Hardcharger](https://github.com/gizmodata/hardcharger) ⭐ 27 | 🐛 18 | 🌐 HTML | 📅 2026-11-23 - An open-source DuckDB server using [Chargewire](https://github.com/gizmodata/chargewire) ⭐ 6 | 🐛 3 | 🌐 C++ | 📅 2026-11-22 (HTTP and Apache Arrow), with authentication, concurrent sessions, a desktop app for macOS and Windows, and ADBC, JDBC, ODBC, and JavaScript clients.
 * [SlackerDB](https://github.com/robotslacker/slackerdb) ⭐ 16 | 🐛 0 | 🌐 Java | 📅 2026-11-22 - Java-based service that exposes DuckDB over the PostgreSQL wire protocol.
-* [VillageSQL](https://github.com/villagesql/vsql-duckdb) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-17 - Aggregate Parquet, CSV and JSON in object storage from SQL, with DuckDB embedded in MySQL.
+* [VillageSQL](https://github.com/villagesql/vsql-duckdb) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-23 - Aggregate Parquet, CSV and JSON in object storage from SQL, with DuckDB embedded in MySQL.
 * [Crunchy Data Warehouse](https://www.crunchydata.com/products/warehouse) - Fully managed DBaaS based in PostgreSQL integrated with DuckDB.
 * [MotherDuck](https://motherduck.com/) - A serverless cloud data warehouse powered by DuckDB.
 * [Termux DuckDB package](https://packages.termux.dev/apt/termux-main/pool/main/libd/libduckdb/) - DuckDB CLI client for the Termux Android terminal emulator.
@@ -528,14 +528,14 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 Official DuckDB extensions, which can installed via `INSTALL ⟨extension_name⟩`.
 
-* [`ducklake`](https://github.com/duckdb/ducklake) ⭐ 3,384 | 🐛 71 | 🌐 C++ | 📅 2026-11-20 - For DuckLake support.
-* [`iceberg`](https://github.com/duckdb/duckdb_iceberg) ⭐ 451 | 🐛 105 | 🌐 C++ | 📅 2026-11-19 - For reading Iceberg tables.
+* [`ducklake`](https://github.com/duckdb/ducklake) ⭐ 3,386 | 🐛 72 | 🌐 C++ | 📅 2026-11-23 - For DuckLake support.
+* [`iceberg`](https://github.com/duckdb/duckdb_iceberg) ⭐ 452 | 🐛 110 | 🌐 C++ | 📅 2026-11-23 - For reading Iceberg tables.
 * [`delta`](https://github.com/duckdb/duckdb_delta) ⭐ 235 | 🐛 55 | 🌐 C++ | 📅 2026-11-19 - For Delta Lake support.
-* [`azure`](https://github.com/duckdb/duckdb_azure) ⭐ 79 | 🐛 39 | 🌐 C++ | 📅 2026-11-20 - For using the Azure Blob storage.
-* [`aws`](https://github.com/duckdb/duckdb_aws) ⭐ 69 | 🐛 40 | 🌐 C++ | 📅 2026-11-20 - For handling AWS credentials.
+* [`azure`](https://github.com/duckdb/duckdb_azure) ⭐ 79 | 🐛 40 | 🌐 C++ | 📅 2026-11-20 - For using the Azure Blob storage.
+* [`aws`](https://github.com/duckdb/duckdb_aws) ⭐ 69 | 🐛 40 | 🌐 C++ | 📅 2026-11-23 - For handling AWS credentials.
 * [`arrow`](https://github.com/duckdb/arrow) ⭐ 49 | 🐛 3 | 🌐 C++ | 📅 2025-05-12 - A zero-copy data integration between Apache Arrow and DuckDB.
 * [`avro`](https://github.com/duckdb/duckdb-avro) ⭐ 35 | 🐛 13 | 🌐 C++ | 📅 2026-11-20 - For reading Avro files.
-* [`inet`](https://github.com/duckdb/duckdb_inet) ⭐ 13 | 🐛 12 | 🌐 C++ | 📅 2026-10-09 - For storing and handling IPv4 and IPv6 Internet addresses.
+* [`inet`](https://github.com/duckdb/duckdb_inet) ⭐ 13 | 🐛 11 | 🌐 C++ | 📅 2026-11-23 - For storing and handling IPv4 and IPv6 Internet addresses.
 * [`fts`](https://duckdb.org/docs/extensions/full_text_search) - To support full-text search.
 * [`json`](https://duckdb.org/docs/stable/data/json/overview) - For reading and writing JSON data.
 * [`mysql`](https://duckdb.org/docs/extensions/mysql) - To read from and write to MySQL databases.
@@ -549,20 +549,20 @@ Official DuckDB extensions, which can installed via `INSTALL ⟨extension_name�
 
 Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨extension_name⟩ FROM community`.
 
-* [`duckpgq`](https://github.com/cwida/duckpgq-extension) ⭐ 515 | 🐛 31 | 🌐 C++ | 📅 2026-11-20 - Add supports for SQL/PGQ (Property Graph Queries) introduced in the SQL:2023 standard.
+* [`duckpgq`](https://github.com/cwida/duckpgq-extension) ⭐ 516 | 🐛 29 | 🌐 C++ | 📅 2026-11-23 - Add supports for SQL/PGQ (Property Graph Queries) introduced in the SQL:2023 standard.
 * [`gsheets`](https://github.com/evidence-dev/duckdb_gsheets) ⭐ 360 | 🐛 16 | 🌐 C++ | 📅 2026-02-21 - Read and write Google Sheets using SQL.
 * [`prql`](https://github.com/ywelsch/duckdb-prql) ⭐ 333 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-29 - Run PRQL commands directly within DuckDB.
 * [`h3`](https://github.com/isaacbrodsky/h3-duckdb) ⭐ 257 | 🐛 18 | 🌐 C | 📅 2026-11-19 - Adds support for the H3 discrete global grid system.
+* [`duckherder`](https://github.com/dentiny/duckdb-distributed-execution) ⭐ 174 | 🐛 18 | 🌐 C++ | 📅 2026-11-24 - Distributed execution for DuckDB queries.
 * [`bigquery`](https://github.com/hafenkran/duckdb-bigquery) ⭐ 173 | 🐛 5 | 🌐 C++ | 📅 2026-11-22 - Integrates DuckDB with Google BigQuery, allowing direct querying and management of BigQuery datasets.
-* [`duckherder`](https://github.com/dentiny/duckdb-distributed-execution) ⭐ 173 | 🐛 18 | 🌐 C++ | 📅 2026-10-24 - Distributed execution for DuckDB queries.
 * [`scrooge`](https://github.com/pdet/Scrooge-McDuck) ⭐ 163 | 🐛 1 | 🌐 C++ | 📅 2026-05-04 - A set of aggregation functions and data scanners on financial data.
-* [`cache_httpfs`](https://github.com/dentiny/duck-read-cache-fs) ⭐ 159 | 🐛 23 | 🌐 C++ | 📅 2026-10-26 - Adds a read caching layer to duckdb filesystem to improve query performance and reduce egress cost.
+* [`cache_httpfs`](https://github.com/dentiny/duck-read-cache-fs) ⭐ 160 | 🐛 23 | 🌐 C++ | 📅 2026-11-24 - Adds a read caching layer to duckdb filesystem to improve query performance and reduce egress cost.
 * [`onager`](https://github.com/CogitatorTech/onager) ⭐ 156 | 🐛 4 | 🌐 Rust | 📅 2026-11-21 - A DuckDB extension for graph data analytics.
 * [`infera`](https://github.com/CogitatorTech/infera) ⭐ 138 | 🐛 5 | 🌐 Rust | 📅 2026-11-21 - A DuckDB extension for in-database inference.
 * [`dash`](https://github.com/gropaul/dash) ⭐ 115 | 🐛 3 | 🌐 C++ | 📅 2026-10-26 - Fully local data canvas and dashboarding app within DuckDB.
 * [`chsql`](https://github.com/lmangani/duckdb-extension-clickhouse-sql) ⭐ 94 | 🐛 2 | 🌐 C++ | 📅 2026-09-04 - ClickHouse SQL Dialect macros for DuckDB.
-* [`stats_duck`](https://github.com/KoliStat/the-stats-duck) ⭐ 66 | 🐛 34 | 🌐 C++ | 📅 2026-11-22 - Statistics for tabular and clinical data: descriptive tables (`table_one`), linear models with robust/clustered standard errors, meta-analysis, bootstrap, and a grammar-of-graphics `VISUALIZE` clause that turns queries into Vega-Lite charts.
-* [`yardstick`](https://github.com/sidequery/yardstick) ⭐ 60 | 🐛 1 | 🌐 C++ | 📅 2026-11-12 - Implements Measures in SQL paper as a DuckDB extension for centralized metric definitions / en embedded semantic layer.
+* [`stats_duck`](https://github.com/KoliStat/the-stats-duck) ⭐ 66 | 🐛 37 | 🌐 C++ | 📅 2026-11-23 - Statistics for tabular and clinical data: descriptive tables (`table_one`), linear models with robust/clustered standard errors, meta-analysis, bootstrap, and a grammar-of-graphics `VISUALIZE` clause that turns queries into Vega-Lite charts.
+* [`yardstick`](https://github.com/sidequery/yardstick) ⭐ 60 | 🐛 2 | 🌐 C++ | 📅 2026-11-12 - Implements Measures in SQL paper as a DuckDB extension for centralized metric definitions / en embedded semantic layer.
 * [`acp`](https://github.com/sidequery/duckdb-acp) ⚠️ Archived - Embeds AI agents such as Claude Code inside of DuckDB via Agent Client Protocol.
 * [`netquack`](https://github.com/hatamiarash7/duckdb-netquack) ⭐ 43 | 🐛 1 | 🌐 C++ | 📅 2026-11-06 - Parsing, extracting, and analyzing domains, URIs, and paths with ease.
 * [`3fs`](https://github.com/open3fs/duckdb-3fs) ⭐ 39 | 🐛 0 | 🌐 C++ | 📅 2025-05-16 - Integrates DuckDB with DeepSeek 3FS distributed file system.
@@ -571,17 +571,17 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 * [`ulid`](https://github.com/Maxxen/duckdb_ulid) ⭐ 25 | 🐛 2 | 🌐 C++ | 📅 2024-07-09 - ULID data type for DuckDB. A ULID is similar to a UUID except that it also contains a timestamp component.
 * [`elasticsearch`](https://github.com/tlinhart/duckdb-elasticsearch) ⭐ 23 | 🐛 5 | 🌐 C++ | 📅 2026-04-29 - Query Elasticsearch indices directly using SQL.
 * [`gaggle`](https://github.com/CogitatorTech/gaggle) ⭐ 20 | 🐛 3 | 🌐 Rust | 📅 2026-11-21 - A DuckDB extension for working with Kaggle datasets.
-* [`query_condition_cache`](https://github.com/dentiny/duckdb-query-condition-cache) ⭐ 19 | 🐛 25 | 🌐 C++ | 📅 2026-10-23 - Caches query conditions to improve performance for repeated-query workloads.
-* [`observefs`](https://github.com/dentiny/duckdb-filesystem-observability) ⭐ 18 | 🐛 3 | 🌐 C++ | 📅 2026-10-26 - I/O observability for DuckDB filesystems with latency statistics and external file cache access insights.
-* [`curl_httpfs`](https://github.com/dentiny/duckdb-curl-filesystem) ⭐ 16 | 🐛 3 | 🌐 C++ | 📅 2026-10-22 - Enhanced HTTP file system with connection pooling, HTTP/2 support, and asynchronous I/O operations.
+* [`query_condition_cache`](https://github.com/dentiny/duckdb-query-condition-cache) ⭐ 19 | 🐛 25 | 🌐 C++ | 📅 2026-11-24 - Caches query conditions to improve performance for repeated-query workloads.
+* [`observefs`](https://github.com/dentiny/duckdb-filesystem-observability) ⭐ 18 | 🐛 3 | 🌐 C++ | 📅 2026-11-24 - I/O observability for DuckDB filesystems with latency statistics and external file cache access insights.
+* [`curl_httpfs`](https://github.com/dentiny/duckdb-curl-filesystem) ⭐ 16 | 🐛 3 | 🌐 C++ | 📅 2026-11-24 - Enhanced HTTP file system with connection pooling, HTTP/2 support, and asynchronous I/O operations.
 * [`pst`](https://github.com/intellekthq/duckdb-pst) ⭐ 12 | 🐛 1 | 🌐 C++ | 📅 2026-11-14 - Read Microsoft PST files in-place with rich schemas for emails, contacts, appointments, tasks, and more.
-* [`cache_prewarm`](https://github.com/dentiny/duckdb-cache-prewarm) ⭐ 11 | 🐛 11 | 🌐 C++ | 📅 2026-10-22 - A Preloads table data blocks into the buffer pool or OS page cache, inspired by PostgreSQL's pg\_prewarm extension.
+* [`cache_prewarm`](https://github.com/dentiny/duckdb-cache-prewarm) ⭐ 11 | 🐛 11 | 🌐 C++ | 📅 2026-11-24 - A Preloads table data blocks into the buffer pool or OS page cache, inspired by PostgreSQL's pg\_prewarm extension.
 * [`ml`](https://github.com/alitrack/duckdb-ml) ⭐ 11 | 🐛 1 | 🌐 Rust | 📅 2026-10-20 - Lightweight, columnar-native ML for DuckDB — train + inference, 34 algorithms, zero Python deps.
-* [`finetype`](https://github.com/meridian-online/finetype) ⭐ 9 | 🐛 2 | 🌐 Rust | 📅 2026-11-18 - Detects the semantic type of text columns and values (emails, dates, IP addresses, currency amounts) and reports the DuckDB type each can be cast to.
+* [`finetype`](https://github.com/meridian-online/finetype) ⭐ 9 | 🐛 3 | 🌐 Rust | 📅 2026-11-24 - Detects the semantic type of text columns and values (emails, dates, IP addresses, currency amounts) and reports the DuckDB type each can be cast to.
 * [`python_udf`](https://github.com/alitrack/duckdb-python) ⭐ 8 | 🐛 2 | 🌐 Rust | 📅 2026-10-19 - Embedded CPython UDFs for DuckDB — py\_eval, py\_agg, py\_scan, py\_register, py\_call, py\_map.
 * [`orc`](https://github.com/alitrack/duckdb_orc) ⭐ 4 | 🐛 1 | 🌐 Rust | 📅 2026-10-10 - Reads Apache ORC files in pure Rust — all primitives, struct, list, map types and every compression codec (Zlib, Snappy, LZO, LZ4, ZSTD).
 * [`pfc`](https://github.com/ImpossibleForge/pfc-duckdb) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-05-19 - Read block-indexed PFC-compressed JSONL logs with timestamp filtering — 25% smaller than gzip with minimal S3 egress.
-* [`gridpin_ext`](https://github.com/gridpin/duckdb-gridpin) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 - Offline forward and reverse geocoding in SQL from a local per-country data file built from Overture Maps data.
+* [`gridpin_ext`](https://github.com/gridpin/duckdb-gridpin) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2026-11-23 - Offline forward and reverse geocoding in SQL from a local per-country data file built from Overture Maps data.
 * [`orkidea`](https://github.com/Tnsor-Labs/duckdb-orkidea) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-11-22 - Extension to attach Oracle Database and query, join, and write its tables from DuckDB, running filters, joins, and aggregates in Oracle. Built on a Rust ADBC driver that reads Arrow directly, so it needs no Oracle Instant Client.
 * [`a5`](https://query.farm/products/extensions/a5/) - Pentagon-based geospatial indexing with the A5 global grid.
 * [`adbc_scanner`](https://query.farm/products/extensions/adbc_scanner/) - Queries other databases from DuckDB using ADBC drivers.
@@ -621,17 +621,17 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 ### Other Extensions
 
 * [Kùzu](https://github.com/kuzudb/kuzu/tree/master/extension/duckdb) ⚠️ Archived - Scan DuckDB tables in Kùzu, an embeddable property graph database management system.
-* [duckdb\_engine](https://github.com/Mause/duckdb_engine) ⭐ 498 | 🐛 100 | 🌐 Python | 📅 2026-11-20 - SQLAlchemy driver for DuckDB.
+* [duckdb\_engine](https://github.com/Mause/duckdb_engine) ⭐ 498 | 🐛 100 | 🌐 Python | 📅 2026-11-23 - SQLAlchemy driver for DuckDB.
 * [FlockMTL](https://github.com/dsg-polymtl/flockmtl) ⭐ 366 | 🐛 29 | 🌐 C++ | 📅 2026-11-02 - Integrate language model (LLM) capabilities directly into your queries and workflows.
-* [UC Catalog Extension](https://github.com/duckdb/uc_catalog) ⭐ 111 | 🐛 39 | 🌐 Python | 📅 2026-11-11 - Proof-of-concept extension combining the `delta` extension with Unity Catalog.
+* [UC Catalog Extension](https://github.com/duckdb/uc_catalog) ⭐ 111 | 🐛 40 | 🌐 Python | 📅 2026-11-11 - Proof-of-concept extension combining the `delta` extension with Unity Catalog.
 * [duckdb-pytables](https://github.com/MarkRoddy/duckdb-pytables) ⭐ 92 | 🐛 7 | 🌐 C++ | 📅 2024-05-03 - DuckDB extension to allow running SQL on arbitrary data sources.
 * [ODBC Scanner DuckDB Extension](https://github.com/rupurt/odbc-scanner-duckdb-extension) ⭐ 88 | 🐛 21 | 🌐 C++ | 📅 2023-09-04 - DuckDB extension to read data directly from databases supporting the ODBC interface.
 * [go-duckfs](https://github.com/firetiger-oss/go-duckfs) ⭐ 66 | 🐛 1 | 🌐 Go | 📅 2026-07-09 - A Go library that mounts `io/fs` file systems as DuckDB virtual file systems, sandboxing all I/O through the Go runtime.
 * [DuckDB.ExtensionKit](https://github.com/Giorgi/DuckDB.ExtensionKit) ⭐ 60 | 🐛 2 | 🌐 C# | 📅 2026-11-22 - Build native DuckDB extensions in C#.
+* [Moraine](https://github.com/morainedb/moraine) ⭐ 51 | 🐛 3 | 🌐 Rust | 📅 2026-11-24 - DuckLake catalog stored in object storage on SlateDB, no separate catalog database required; also adds column indexes.
 * [duckdb-extension-template-zig](https://github.com/rupurt/duckdb-extension-template-zig) ⭐ 35 | 🐛 1 | 🌐 Nix | 📅 2024-03-16 - A Zig & Nix toolkit template for building extensions against multiple versions of DuckDB using Zig, C or C++.
-* [ERPL Web](https://github.com/DataZooDE/erpl-web) ⭐ 34 | 🐛 6 | 🌐 C++ | 📅 2026-11-22 - ERPL Web is a DuckDB extension that connects API-based ecosystems via standard interfaces like OData, GraphQL, and REST.
+* [ERPL Web](https://github.com/DataZooDE/erpl-web) ⭐ 34 | 🐛 6 | 🌐 C++ | 📅 2026-11-23 - ERPL Web is a DuckDB extension that connects API-based ecosystems via standard interfaces like OData, GraphQL, and REST.
 * [duckdb\_protobuf](https://github.com/0xcaff/duckdb_protobuf) ⭐ 30 | 🐛 7 | 🌐 Nix | 📅 2026-11-07 - Plugin for querying encoded protobuf messages (both sequences and individual messages per file).
-* [Moraine](https://github.com/morainedb/moraine) ⭐ 25 | 🐛 1 | 🌐 Rust | 📅 2026-11-21 - DuckLake catalog stored in object storage on SlateDB, no separate catalog database required; also adds column indexes.
 * [quack-zig](https://github.com/mlafeldt/quack-zig) ⭐ 23 | 🐛 0 | 🌐 Zig | 📅 2025-10-07 - The infamous DuckDB quack extension rewritten in C and built with Zig. Proof that you can develop DuckDB extensions without drowning in boilerplate.
 * [template-duckdb-extension-zig](https://github.com/habedi/template-duckdb-extension-zig) ⭐ 7 | 🐛 1 | 🌐 Zig | 📅 2026-10-23: A template for developing DuckDB extensions in Zig using DuckDB's C API.
 * [duckdb-jfr-extension](https://github.com/ocadaruma/duckdb-jfr-extension) ⭐ 6 | 🐛 1 | 🌐 Rust | 📅 2024-10-15 - DuckDB extension to read JFR (Java Flight Recorder) files directly.
@@ -643,7 +643,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 
 ### Extension Statistics
 
-* [DuckDB Extension Radar](https://github.com/mehd-io/duckdb-extension-radar) ⭐ 121 | 🐛 1 | 🌐 Python | 📅 2026-11-22 - Repository that contains DuckDB extensions on GitHub. Refreshed daily.
+* [DuckDB Extension Radar](https://github.com/mehd-io/duckdb-extension-radar) ⭐ 121 | 🐛 1 | 🌐 Python | 📅 2026-11-23 - Repository that contains DuckDB extensions on GitHub. Refreshed daily.
 
 ## Tutorials
 
@@ -720,4 +720,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
